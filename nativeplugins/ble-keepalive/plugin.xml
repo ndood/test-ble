@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<plugin id="ble.keepalive" version="1.0.0">
+	<name>BleKeepAlive</name>
+	<platform name="android">
+		<config-file target="AndroidManifest.xml" parent="/manifest/application">
+			<service
+				android:name="com.ble.keepalive.BleKeepAliveService"
+				android:enabled="true"
+				android:exported="false"
+				android:foregroundServiceType="connectedDevice" />
+		</config-file>
+		<source-file src="android/src/com/ble/keepalive/BleKeepAliveService.java" target-dir="src/com/ble/keepalive" />
+	</platform>
+</plugin>

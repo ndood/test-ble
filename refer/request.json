@@ -1,0 +1,4554 @@
+{
+  "id": "1769478561875-763",
+  "serve": "AUTH",
+  "method": "POST",
+  "url": "http://core.jihuozao.cn:7777/api/v1/things/device/msg/property-log/index",
+  "contentType": "JSON",
+  "duration": "355ms",
+  "request": {
+    "headers": {
+      "Content-Type": "application/json;charset=UTF-8",
+      "iThings-app-code": "core",
+      "ithings-project-id": "326221478041936",
+      "ithings-token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJVc2VySUQiOiIzMjYyMjE0NDcyOTk0MDgiLCJBcHBDb2RlIjoiY29yZSIsIkRldmljZUlEIjoiIiwiaWF0IjoxNzY5NDM1OTc3LCJqdGkiOiIxMTE2In0.WwWxDPwj-UqRQB4q4kqDFbq58qZDBcbQQEba3dlGfnc",
+      "ithings-user-role": "2"
+    },
+    "body": {
+      "productID": "watch",
+      "deviceName": "hx-A10251026010",
+      "timeStart": "1769184000000",
+      "timeEnd": "1769212800000",
+      "self": true,
+      "hideLoading": true,
+      "dataID": "heart_rate"
+    },
+    "hideLoading": true,
+    "hideToast": true
+  },
+  "response": {
+    "statusCode": 200,
+    "code": 200,
+    "msg": "success",
+    "data": {
+      "code": 200,
+      "msg": "success",
+      "data": {
+        "list": [
+          {
+            "timestamp": "1769209202698",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:59:17Z\",\"value\":86}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209202639",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:58:17Z\",\"value\":86}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209202586",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:57:17Z\",\"value\":84}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209202513",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:56:17Z\",\"value\":97}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209050872",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:53:12Z\",\"value\":96}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209050800",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:52:12Z\",\"value\":95}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209050727",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:51:12Z\",\"value\":99}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209050667",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:50:12Z\",\"value\":97}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209050599",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:49:12Z\",\"value\":97}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209050529",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:48:12Z\",\"value\":95}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209050466",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:47:12Z\",\"value\":93}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209050396",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:46:12Z\",\"value\":92}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209050325",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:45:12Z\",\"value\":78}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209050253",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:44:12Z\",\"value\":77}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209050183",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:43:12Z\",\"value\":75}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209050119",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:42:12Z\",\"value\":73}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209050048",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:41:12Z\",\"value\":73}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209049986",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:40:12Z\",\"value\":79}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209049876",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:39:12Z\",\"value\":78}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209049797",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:38:12Z\",\"value\":76}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209049696",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:37:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209049565",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:36:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209049504",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:35:12Z\",\"value\":73}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209049442",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:34:12Z\",\"value\":78}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209049380",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:33:12Z\",\"value\":76}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209049317",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:32:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209049231",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:31:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209049165",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:30:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209049096",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:29:12Z\",\"value\":73}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209049031",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:28:12Z\",\"value\":73}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209048967",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:27:12Z\",\"value\":73}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209048898",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:26:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209048834",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:25:12Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209048762",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:24:12Z\",\"value\":80}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209048702",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:23:12Z\",\"value\":78}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209048637",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:22:12Z\",\"value\":77}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209048576",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:21:12Z\",\"value\":75}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209048515",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:20:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209048451",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:19:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209048390",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:18:12Z\",\"value\":77}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209048325",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:17:12Z\",\"value\":79}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209048263",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:16:12Z\",\"value\":78}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209048201",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:15:12Z\",\"value\":76}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209048101",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:14:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209048037",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:13:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209047971",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:12:12Z\",\"value\":86}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209047856",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:11:12Z\",\"value\":85}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209047792",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:10:12Z\",\"value\":85}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209047724",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:09:12Z\",\"value\":84}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209047654",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:08:12Z\",\"value\":82}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209047586",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:07:12Z\",\"value\":81}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209047515",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:06:12Z\",\"value\":80}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209047443",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:05:12Z\",\"value\":78}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209047373",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:04:12Z\",\"value\":78}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209047300",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:03:12Z\",\"value\":77}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209047225",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:02:12Z\",\"value\":77}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209047156",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:01:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209047094",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T22:00:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209047029",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:59:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209046960",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:58:12Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209046891",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:57:12Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209046821",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:56:12Z\",\"value\":77}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209046749",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:55:12Z\",\"value\":76}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209046679",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:54:12Z\",\"value\":76}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209046615",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:53:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209046550",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:52:12Z\",\"value\":73}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209046481",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:51:12Z\",\"value\":71}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209046416",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:50:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209046307",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:49:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209046234",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:48:12Z\",\"value\":71}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209046171",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:47:12Z\",\"value\":71}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209046017",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:46:12Z\",\"value\":71}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209045953",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:45:12Z\",\"value\":81}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209045885",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:44:12Z\",\"value\":81}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209045815",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:43:12Z\",\"value\":79}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209045744",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:42:12Z\",\"value\":78}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209045673",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:41:12Z\",\"value\":76}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209045609",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:40:12Z\",\"value\":82}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209045538",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:39:12Z\",\"value\":81}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209045467",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:38:12Z\",\"value\":79}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209045394",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:37:12Z\",\"value\":78}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209045323",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:36:12Z\",\"value\":77}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209045249",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:35:12Z\",\"value\":77}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209045188",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:34:12Z\",\"value\":76}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209045124",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:33:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209045057",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:32:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209044987",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:31:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209044918",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:30:12Z\",\"value\":73}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209044848",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:29:12Z\",\"value\":85}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209044778",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:28:12Z\",\"value\":85}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209044706",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:27:12Z\",\"value\":84}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209044637",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:26:12Z\",\"value\":82}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209044571",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:25:12Z\",\"value\":80}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209044456",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:24:12Z\",\"value\":78}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209044396",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:23:12Z\",\"value\":78}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209044322",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:22:12Z\",\"value\":76}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209044186",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:21:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209044122",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:20:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209044052",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:19:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209043978",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:18:12Z\",\"value\":75}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209043913",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:17:12Z\",\"value\":77}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209043841",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:16:12Z\",\"value\":75}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209043770",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:15:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209043699",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:14:12Z\",\"value\":73}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209043627",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:13:12Z\",\"value\":71}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209043560",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:12:12Z\",\"value\":69}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209043488",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:11:12Z\",\"value\":83}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209043417",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:10:12Z\",\"value\":81}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209043347",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:09:12Z\",\"value\":79}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209043272",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:08:12Z\",\"value\":77}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209043202",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:07:12Z\",\"value\":76}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209043137",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:06:12Z\",\"value\":76}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209043069",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:05:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209043006",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:04:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209042936",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:03:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209042868",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:02:12Z\",\"value\":71}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209042799",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:01:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209042728",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T21:00:12Z\",\"value\":73}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209042662",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:59:12Z\",\"value\":73}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209042532",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:58:12Z\",\"value\":71}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209042438",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:57:12Z\",\"value\":69}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209042303",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:56:12Z\",\"value\":68}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209042236",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:55:12Z\",\"value\":76}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209042164",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:54:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209042099",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:53:12Z\",\"value\":73}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209042033",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:52:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209041964",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:51:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209041892",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:50:12Z\",\"value\":76}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209041825",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:49:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209041760",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:48:12Z\",\"value\":73}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209041698",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:47:12Z\",\"value\":71}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209041630",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:46:12Z\",\"value\":71}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209041560",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:45:12Z\",\"value\":78}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209041490",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:44:12Z\",\"value\":77}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209041421",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:43:12Z\",\"value\":76}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209041357",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:42:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209041293",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:41:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209041222",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:40:12Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209041159",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:39:12Z\",\"value\":71}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209041091",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:38:12Z\",\"value\":71}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209041026",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:37:12Z\",\"value\":71}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209040961",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:36:12Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209040893",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:35:12Z\",\"value\":68}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209040787",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:34:12Z\",\"value\":67}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209040726",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:33:12Z\",\"value\":66}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209040669",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:32:12Z\",\"value\":65}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209040533",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:31:12Z\",\"value\":63}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209040464",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:30:12Z\",\"value\":61}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209040393",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:29:12Z\",\"value\":78}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209040324",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:28:12Z\",\"value\":78}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209040251",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:27:12Z\",\"value\":76}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209040173",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:26:12Z\",\"value\":75}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209040109",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:25:12Z\",\"value\":73}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209040041",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:24:12Z\",\"value\":73}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209039970",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:23:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209039897",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:22:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209039836",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:21:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209039773",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:20:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209039713",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:19:12Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209039652",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:18:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209039590",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:17:12Z\",\"value\":71}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209039528",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:16:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209039466",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:15:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209039407",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:14:12Z\",\"value\":71}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209039343",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:13:12Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209039280",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:12:12Z\",\"value\":68}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209039221",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:11:12Z\",\"value\":75}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209039160",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:10:12Z\",\"value\":73}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209039106",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:09:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209039049",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:08:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209038993",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:07:12Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209038925",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:06:12Z\",\"value\":77}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209038862",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:05:12Z\",\"value\":77}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209038803",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:04:12Z\",\"value\":75}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209038743",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:03:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209038680",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:02:12Z\",\"value\":73}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209038612",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:01:12Z\",\"value\":73}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209038552",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T20:00:12Z\",\"value\":80}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209038476",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:59:12Z\",\"value\":78}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209038405",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:58:12Z\",\"value\":76}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209038334",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:57:12Z\",\"value\":75}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209038271",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:56:12Z\",\"value\":73}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209038198",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:55:12Z\",\"value\":77}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209038136",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:54:12Z\",\"value\":75}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209038075",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:53:12Z\",\"value\":73}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209038013",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:52:12Z\",\"value\":71}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209037954",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:51:12Z\",\"value\":69}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209037890",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:50:12Z\",\"value\":75}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209037829",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:49:12Z\",\"value\":75}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209037765",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:48:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209037706",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:47:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209037645",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:46:12Z\",\"value\":71}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209037586",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:45:12Z\",\"value\":73}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209037521",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:44:12Z\",\"value\":73}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209037463",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:43:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209037408",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:42:12Z\",\"value\":71}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209037315",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:41:12Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209037254",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:40:12Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209037193",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:39:12Z\",\"value\":73}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209037132",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:38:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209037073",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:37:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209037011",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:36:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209036953",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:35:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209036891",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:34:12Z\",\"value\":76}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209036827",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:33:12Z\",\"value\":76}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209036766",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:32:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209036707",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:31:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209036651",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:30:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209036587",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:29:12Z\",\"value\":73}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209036529",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:28:12Z\",\"value\":73}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209036469",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:27:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209036395",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:26:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209036322",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:25:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209036250",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:24:12Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209036178",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:23:12Z\",\"value\":73}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209036114",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:22:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209036044",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:21:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209035986",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:20:12Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209035930",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:19:12Z\",\"value\":69}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209035871",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:18:12Z\",\"value\":73}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209035818",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:17:12Z\",\"value\":71}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209035691",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:16:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209035620",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:15:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209035550",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:14:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209035481",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:13:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209035410",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:12:12Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209035339",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:11:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209035275",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:10:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209035209",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:09:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209035145",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:08:12Z\",\"value\":71}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209035080",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:07:12Z\",\"value\":71}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209035016",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:06:12Z\",\"value\":79}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209034945",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:05:12Z\",\"value\":79}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209034872",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:04:12Z\",\"value\":77}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209034801",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:03:12Z\",\"value\":75}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209034736",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:02:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209034661",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:01:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209034589",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T19:00:12Z\",\"value\":75}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209034515",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:59:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209034448",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:58:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209034378",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:57:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209034304",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:56:12Z\",\"value\":71}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209034232",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:55:12Z\",\"value\":76}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209034175",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:54:12Z\",\"value\":75}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209034123",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:53:12Z\",\"value\":73}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209034069",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:52:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209033957",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:51:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209033892",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:50:12Z\",\"value\":86}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209033827",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:49:12Z\",\"value\":84}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209033721",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:48:12Z\",\"value\":82}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209033661",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:47:12Z\",\"value\":82}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209033600",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:46:12Z\",\"value\":81}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209033539",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:45:12Z\",\"value\":80}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209033475",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:44:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209033415",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:43:12Z\",\"value\":71}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209033355",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:42:12Z\",\"value\":71}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209033290",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:41:12Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209033227",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:40:12Z\",\"value\":69}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209033167",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:39:12Z\",\"value\":86}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209033105",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:38:12Z\",\"value\":84}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209033046",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:37:12Z\",\"value\":82}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209032984",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:36:12Z\",\"value\":82}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209032922",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:35:12Z\",\"value\":82}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209032863",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:34:12Z\",\"value\":76}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209032797",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:33:12Z\",\"value\":75}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209032730",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:32:12Z\",\"value\":75}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209032665",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:31:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209032608",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:30:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209032551",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:29:12Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209032500",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:28:12Z\",\"value\":80}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209032447",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:27:12Z\",\"value\":80}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209032325",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:26:12Z\",\"value\":80}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209032253",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:25:12Z\",\"value\":80}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209032185",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:24:12Z\",\"value\":79}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209032089",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:23:12Z\",\"value\":87}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209032008",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:22:12Z\",\"value\":85}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209031938",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:21:12Z\",\"value\":83}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209031868",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:20:12Z\",\"value\":82}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209031796",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:19:12Z\",\"value\":80}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209031723",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:18:12Z\",\"value\":85}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209031650",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:17:12Z\",\"value\":83}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209031579",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:16:12Z\",\"value\":78}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209031514",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:15:12Z\",\"value\":77}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209031453",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:14:12Z\",\"value\":76}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209031390",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:13:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209031324",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:12:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209031253",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:11:12Z\",\"value\":86}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209031186",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:10:12Z\",\"value\":84}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209031121",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:09:12Z\",\"value\":83}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209031047",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:08:12Z\",\"value\":81}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209030973",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:07:12Z\",\"value\":79}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209030899",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:06:12Z\",\"value\":77}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209030841",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:05:12Z\",\"value\":77}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209030784",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:04:12Z\",\"value\":77}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209030732",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:03:12Z\",\"value\":76}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209030680",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:02:12Z\",\"value\":75}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209030566",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:01:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209030505",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T18:00:12Z\",\"value\":79}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209030434",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:59:12Z\",\"value\":79}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209030363",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:58:12Z\",\"value\":77}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209030292",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:57:12Z\",\"value\":77}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209030220",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:56:12Z\",\"value\":75}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209030147",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:55:12Z\",\"value\":71}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209030078",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:54:12Z\",\"value\":71}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209030011",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:53:12Z\",\"value\":71}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209029933",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:52:12Z\",\"value\":69}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209029866",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:51:12Z\",\"value\":69}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209029800",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:50:12Z\",\"value\":67}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209029736",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:49:12Z\",\"value\":82}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209029672",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:48:12Z\",\"value\":82}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209029601",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:47:12Z\",\"value\":80}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209029539",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:46:12Z\",\"value\":79}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209029465",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:45:12Z\",\"value\":78}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209029402",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:44:12Z\",\"value\":79}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209029338",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:43:12Z\",\"value\":77}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209029277",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:42:12Z\",\"value\":76}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209029178",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:41:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209029110",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:40:12Z\",\"value\":72}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209029051",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:39:12Z\",\"value\":77}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209028994",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:38:12Z\",\"value\":75}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209028941",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:37:12Z\",\"value\":75}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209028846",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:36:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209028788",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:35:12Z\",\"value\":74}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209028731",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:34:12Z\",\"value\":87}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209028674",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:33:12Z\",\"value\":86}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209028617",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:32:12Z\",\"value\":84}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209028557",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:31:12Z\",\"value\":83}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209028495",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:30:12Z\",\"value\":82}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209028430",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:29:12Z\",\"value\":80}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209028370",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:28:12Z\",\"value\":83}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209028308",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:27:12Z\",\"value\":83}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209028245",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:26:12Z\",\"value\":81}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209028185",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:25:12Z\",\"value\":81}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209028087",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:24:12Z\",\"value\":79}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209028006",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:23:12Z\",\"value\":83}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209027945",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:22:12Z\",\"value\":82}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209027882",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:21:12Z\",\"value\":80}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209027808",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:20:12Z\",\"value\":79}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209027738",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:19:12Z\",\"value\":78}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209027667",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:18:12Z\",\"value\":83}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209027610",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:17:12Z\",\"value\":82}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209027553",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:16:12Z\",\"value\":80}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209027497",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:15:12Z\",\"value\":88}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209027438",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:14:12Z\",\"value\":87}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209027365",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:13:12Z\",\"value\":85}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209027314",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:12:12Z\",\"value\":84}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209027231",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:11:12Z\",\"value\":82}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209027174",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:10:12Z\",\"value\":80}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209027117",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:09:12Z\",\"value\":80}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209027056",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:08:12Z\",\"value\":78}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209026979",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:07:12Z\",\"value\":77}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209026911",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:06:12Z\",\"value\":77}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209026837",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:05:12Z\",\"value\":76}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209026768",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:04:12Z\",\"value\":82}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209026691",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:03:12Z\",\"value\":82}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209026621",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:02:12Z\",\"value\":82}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209026549",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:01:12Z\",\"value\":82}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209026478",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T17:00:12Z\",\"value\":81}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209026414",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:59:12Z\",\"value\":81}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209026351",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:58:12Z\",\"value\":79}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209026291",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:57:12Z\",\"value\":78}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209026227",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:56:12Z\",\"value\":78}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209026165",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:55:12Z\",\"value\":77}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209026104",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:54:12Z\",\"value\":81}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209026045",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:53:12Z\",\"value\":81}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209025987",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:52:12Z\",\"value\":79}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209025929",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:51:12Z\",\"value\":79}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209025870",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:50:12Z\",\"value\":78}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209025808",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:49:12Z\",\"value\":96}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209025747",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:48:12Z\",\"value\":94}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209025695",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:47:12Z\",\"value\":93}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209025608",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:46:12Z\",\"value\":92}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209025546",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:45:12Z\",\"value\":91}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209025485",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:44:12Z\",\"value\":89}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209025427",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:43:12Z\",\"value\":87}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209025370",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:42:12Z\",\"value\":85}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209025305",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:41:12Z\",\"value\":83}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209025235",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:40:12Z\",\"value\":82}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209025164",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:39:12Z\",\"value\":82}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209025099",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:38:12Z\",\"value\":80}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209025035",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:37:12Z\",\"value\":80}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209024962",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:36:12Z\",\"value\":80}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209024892",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:35:12Z\",\"value\":80}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209024820",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:34:12Z\",\"value\":80}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209024751",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:33:12Z\",\"value\":78}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209024684",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:32:12Z\",\"value\":86}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209024612",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:31:12Z\",\"value\":84}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209024540",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:30:12Z\",\"value\":84}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209024466",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:29:12Z\",\"value\":84}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209024393",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:28:12Z\",\"value\":84}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209024322",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:27:12Z\",\"value\":92}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209024249",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:26:12Z\",\"value\":92}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209024193",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:25:12Z\",\"value\":90}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209024135",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:24:12Z\",\"value\":88}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209024081",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:23:12Z\",\"value\":88}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769209024030",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:22:12Z\",\"value\":87}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769185298061",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:21:09Z\",\"value\":89}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769185297993",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:20:09Z\",\"value\":87}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769185297923",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:19:09Z\",\"value\":86}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769185297842",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:18:09Z\",\"value\":0}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769185007760",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:15:51Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769185007690",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:14:51Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769185007622",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:13:51Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769185007565",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:12:51Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769185007507",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:11:51Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769185007451",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:10:51Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769185007397",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:09:51Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769185007343",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:08:51Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184505103",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:07:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184505029",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:06:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184504965",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:05:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184504890",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:04:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184504832",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:03:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184504772",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:02:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184504715",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:01:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184504651",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T16:00:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184504584",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T15:59:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184504516",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T15:58:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184504450",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T15:57:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184504389",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T15:56:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184504326",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T15:55:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184504262",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T15:54:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184504201",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T15:53:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184504141",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T15:52:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184504081",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T15:51:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184504024",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T15:50:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184503944",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T15:49:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184503883",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T15:48:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184503821",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T15:47:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184503760",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T15:46:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184503692",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T15:45:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184503624",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T15:44:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184503557",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T15:43:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184503476",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T15:42:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184503400",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T15:41:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184503326",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T15:40:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184503255",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T15:39:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184503181",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T15:38:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184503113",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T15:37:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184503045",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T15:36:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184502973",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T15:35:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184502904",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T15:34:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184502839",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T15:33:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184502765",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T15:32:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184502706",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T15:31:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184502648",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T15:30:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184502591",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T15:29:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184502532",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T15:28:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184502472",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T15:27:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184502399",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T15:26:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          },
+          {
+            "timestamp": "1769184502341",
+            "deviceName": "hx-A10251026010",
+            "dataID": "heart_rate",
+            "dataName": "心率",
+            "value": "{\"_data_id\":\"heart_rate\",\"product_id\":\"watch\",\"timestamp\":\"2026-01-23T15:25:41Z\",\"value\":70}",
+            "tenantCode": "2-",
+            "projectID": "326221478041936",
+            "areaID": "2"
+          }
+        ],
+        "page": 0,
+        "pageSize": 0,
+        "total": 451
+      }
+    }
+  }
+}

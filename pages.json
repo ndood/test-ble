@@ -1,0 +1,195 @@
+{
+  "pages": [
+    {
+      "path": "pages/login/login",
+      "style": {
+        "disableScroll": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/login/sms",
+      "style": {
+        "disableScroll": true,
+        "navigationBarTitleText": "验证码登录"
+      }
+    },
+    {
+      "path": "pages/today/index",
+      "style": {
+        "navigationBarTitleText": "今日概览",
+        "backgroundColor": "#F5F7FB"
+      }
+    },
+    {
+      "path": "pages/device/index",
+      "style": {
+        "navigationBarTitleText": "我的设备",
+        "backgroundColor": "#F7F9FD"
+      }
+    },
+    {
+      "path": "pages/profile/index",
+      "style": {
+        "backgroundColor": "#F5F7FB",
+        "navigationBarTitleText": "我的"
+      }
+    },
+    {
+      "path": "pages/profile/user/index",
+      "style": {
+        "navigationBarTitleText": "用户信息"
+      }
+    },
+    {
+      "path": "pages/profile/info/index",
+      "style": {
+        "navigationBarTitleText": "个人资料"
+      }
+    },
+    {
+      "path": "pages/profile/settings/index",
+      "style": {
+        "navigationBarTitleText": "设置"
+      }
+    },
+    {
+      "path": "pages/debug/index",
+      "style": {
+        "navigationBarTitleText": "调试工具"
+      }
+    },
+    {
+      "path": "pages/verify/index",
+      "style": {
+        "navigationBarTitleText": "请输入验证码"
+      }
+    },
+    {
+      "path": "pages/register/index",
+      "style": {
+        "navigationBarTitleText": "用户注册"
+      }
+    },
+    {
+      "path": "pages/charts/exercise/index",
+      "style": {
+        "app-plus": {
+          "titleNView": {
+            "titleText": "运动记录",
+            "buttons": [
+              {
+                "text": "\ue63b",
+                "fontSrc": "/static/ui/common/iconfont.ttf",
+                "fontSize": "20px",
+                "color": "#999999",
+                "float": "right"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "path": "pages/charts/sleep/index",
+      "style": {
+        "navigationBarTitleText": "睡眠",
+        "app-plus": {
+          "titleNView": {
+            "titleText": "睡眠",
+            "buttons": [
+              {
+                "text": "\ue63b",
+                "fontSrc": "/static/ui/common/iconfont.ttf",
+                "fontSize": "20px",
+                "color": "#999999",
+                "float": "right"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "path": "pages/charts/light/index",
+      "style": {
+        "navigationBarTitleText": "光照",
+        "app-plus": {
+          "titleNView": {
+            "titleText": "光照",
+            "buttons": [
+              {
+                "text": "\ue63b",
+                "fontSrc": "/static/ui/common/iconfont.ttf",
+                "fontSize": "20px",
+                "color": "#999999",
+                "float": "right"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "path": "pages/charts/heart/index",
+      "style": {
+        "navigationBarTitleText": "心率",
+        "app-plus": {
+          "titleNView": {
+            "titleText": "心率",
+            "buttons": [
+              {
+                "text": "\ue63b",
+                "fontSrc": "/static/ui/common/iconfont.ttf",
+                "fontSize": "20px",
+                "color": "#999999",
+                "float": "right"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "path": "pages/profile/achievement/index",
+      "style": {
+        "navigationBarTitleText": "我的成就",
+        "backgroundColor": "#F5F7FB"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "健康生活",
+    "navigationBarBackgroundColor": "#F5F7FB",
+    "backgroundColor": "#F5F7FB",
+    "loadingLateColor": "#22c55e"
+  },
+  "tabBar": {
+    "color": "rgba(154,160,180,1)",
+    "selectedColor": "#A3D977",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/today/index",
+        "text": "今日",
+        "iconPath": "static/ui/common/md-today.png",
+        "selectedIconPath": "static/ui/common/md-today-active.png"
+      },
+      {
+        "pagePath": "pages/device/index",
+        "text": "设备",
+        "iconPath": "static/ui/common/md-device.png",
+        "selectedIconPath": "static/ui/common/md-device-active.png"
+      },
+      {
+        "pagePath": "pages/profile/index",
+        "text": "我的",
+        "iconPath": "static/ui/common/md-account.png",
+        "selectedIconPath": "static/ui/common/md-account-active.png"
+      }
+    ]
+  },
+  "uniIdRouter": {}
+}

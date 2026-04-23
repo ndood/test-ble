@@ -1,0 +1,44 @@
+{
+  "extends": "@vue/tsconfig/tsconfig.dom.json",
+  "compilerOptions": {
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "allowJs": true,
+    "ignoreDeprecations": "5.0",
+    "isolatedModules": false,
+    "target": "ES2017",
+    "module": "ES2015",
+    "strict": false,
+    "jsx": "preserve",
+    "jsxImportSource": "vue",
+    "moduleResolution": "node",
+    "sourceMap": true,
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./*"]
+    },
+    "outDir": "./built",
+    "lib": ["esnext", "dom", "ES2015"],
+    "types": [
+      "@dcloudio/types",
+      "node",
+      "jest"
+    ],
+    "verbatimModuleSyntax": false,
+    "downlevelIteration": true
+  },
+  "vueCompilerOptions": {
+    "nativeTags": ["block", "component", "template", "slot"]
+  },
+  "include": ["**/*.ts", "**/*.d.ts", "**/*.tsx", "**/*.vue", "api/module/**/*.d.ts", "api/**/*.ts"],
+  "exclude": [
+    "node_modules/**/*",
+    "**/*.js",
+    "**/*.m.ts",
+    "**/*.json",
+    "**/utils/*",
+    "tests/**/*",
+    "docs/**/*",
+    "dist/**/*"
+  ]
+}

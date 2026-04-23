@@ -1,0 +1,368 @@
+{
+  "properties": [
+    {
+      "identifier": "user_name",
+      "tag": 1,
+      "name": "用户名",
+      "desc": "用户名字",
+      "required": false,
+      "extendConfig": "",
+      "isCanSceneLinkage": 1,
+      "isShareAuthPerm": 0,
+      "funcGroup": 1,
+      "controlMode": 1,
+      "userPerm": 3,
+      "recordMode": 1,
+      "isPassword": 2,
+      "order": 0,
+      "mode": "rw",
+      "define": {
+        "type": "string",
+        "max": "2048"
+      },
+      "isUseShadow": false,
+      "isNoRecord": false
+    },
+    {
+      "identifier": "gender",
+      "tag": 1,
+      "name": "性别",
+      "desc": "1男/0女",
+      "required": false,
+      "extendConfig": "",
+      "isCanSceneLinkage": 1,
+      "isShareAuthPerm": 0,
+      "funcGroup": 1,
+      "controlMode": 1,
+      "userPerm": 3,
+      "recordMode": 1,
+      "isPassword": 2,
+      "order": 0,
+      "mode": "rw",
+      "define": {
+        "type": "bool",
+        "mapping": {
+          "0": "女",
+          "1": "男"
+        },
+        "start": "0"
+      },
+      "isUseShadow": false,
+      "isNoRecord": false
+    },
+    {
+      "identifier": "birthday",
+      "tag": 1,
+      "name": "出生年月",
+      "desc": "19891214",
+      "required": false,
+      "extendConfig": "",
+      "isCanSceneLinkage": 1,
+      "isShareAuthPerm": 0,
+      "funcGroup": 1,
+      "controlMode": 1,
+      "userPerm": 3,
+      "recordMode": 1,
+      "isPassword": 2,
+      "order": 0,
+      "mode": "rw",
+      "define": {
+        "type": "string",
+        "max": "30"
+      },
+      "isUseShadow": false,
+      "isNoRecord": false
+    },
+    {
+      "identifier": "registration_date",
+      "tag": 1,
+      "name": "注册时间",
+      "desc": "unix_timestamp",
+      "required": false,
+      "extendConfig": "",
+      "isCanSceneLinkage": 1,
+      "isShareAuthPerm": 0,
+      "funcGroup": 1,
+      "controlMode": 1,
+      "userPerm": 3,
+      "recordMode": 1,
+      "isPassword": 2,
+      "order": 0,
+      "mode": "rw",
+      "define": {
+        "type": "timestamp"
+      },
+      "isUseShadow": false,
+      "isNoRecord": false
+    },
+    {
+      "identifier": "lux",
+      "tag": 1,
+      "name": "光照度",
+      "desc": "光照强度物模型-时间戳为ms单位",
+      "required": false,
+      "extendConfig": "",
+      "isCanSceneLinkage": 1,
+      "isShareAuthPerm": 0,
+      "funcGroup": 1,
+      "controlMode": 1,
+      "userPerm": 0,
+      "recordMode": 1,
+      "isPassword": 2,
+      "order": 0,
+      "mode": "rw",
+      "define": {
+        "type": "struct",
+        "specs": [
+          {
+            "identifier": "value",
+            "name": "光照度",
+            "dataType": {
+              "type": "int",
+              "min": "0",
+              "max": "65535",
+              "start": "0",
+              "step": "1",
+              "unit": "lux"
+            }
+          },
+          {
+            "identifier": "timestamp",
+            "name": "时间戳",
+            "dataType": {
+              "type": "timestamp"
+            }
+          }
+        ]
+      },
+      "isUseShadow": false,
+      "isNoRecord": false
+    },
+    {
+      "identifier": "heart_rate",
+      "tag": 1,
+      "name": "心率",
+      "desc": "人体心率-时间戳为ms单位",
+      "required": false,
+      "extendConfig": "",
+      "isCanSceneLinkage": 1,
+      "isShareAuthPerm": 0,
+      "funcGroup": 1,
+      "controlMode": 1,
+      "userPerm": 0,
+      "recordMode": 1,
+      "isPassword": 2,
+      "order": 0,
+      "mode": "rw",
+      "define": {
+        "type": "struct",
+        "specs": [
+          {
+            "identifier": "value",
+            "name": "心率",
+            "dataType": {
+              "type": "int",
+              "min": "0",
+              "max": "1000",
+              "start": "0",
+              "step": "1",
+              "unit": "次/min"
+            }
+          },
+          {
+            "identifier": "timestamp",
+            "name": "时间戳",
+            "dataType": {
+              "type": "timestamp"
+            }
+          }
+        ]
+      },
+      "isUseShadow": false,
+      "isNoRecord": false
+    },
+    {
+      "identifier": "sleep_time",
+      "tag": 1,
+      "name": "睡眠时间",
+      "desc": "人体睡眠时间-时间戳为ms单位",
+      "required": false,
+      "extendConfig": "",
+      "isCanSceneLinkage": 1,
+      "isShareAuthPerm": 0,
+      "funcGroup": 1,
+      "controlMode": 1,
+      "userPerm": 0,
+      "recordMode": 1,
+      "isPassword": 2,
+      "order": 0,
+      "mode": "rw",
+      "define": {
+        "type": "struct",
+        "specs": [
+          {
+            "identifier": "start_time",
+            "name": "开始时间",
+            "dataType": {
+              "type": "timestamp"
+            }
+          },
+          {
+            "identifier": "stop_time",
+            "name": "结束时间",
+            "dataType": {
+              "type": "timestamp"
+            }
+          },
+          {
+            "identifier": "sleep_time",
+            "name": "睡眠时长",
+            "dataType": {
+              "type": "int",
+              "min": "0",
+              "max": "65535",
+              "start": "0",
+              "step": "1",
+              "unit": "min"
+            }
+          }
+        ]
+      },
+      "isUseShadow": false,
+      "isNoRecord": false
+    },
+    {
+      "identifier": "day_steps",
+      "tag": 1,
+      "name": "当天运动步数",
+      "desc": "人体运动当天的步数，用以记录的-时间戳为ms单位",
+      "required": false,
+      "extendConfig": "",
+      "isCanSceneLinkage": 1,
+      "isShareAuthPerm": 0,
+      "funcGroup": 1,
+      "controlMode": 1,
+      "userPerm": 0,
+      "recordMode": 1,
+      "isPassword": 2,
+      "order": 0,
+      "mode": "rw",
+      "define": {
+        "type": "struct",
+        "specs": [
+          {
+            "identifier": "value",
+            "name": "运动步数",
+            "dataType": {
+              "type": "int",
+              "min": "0",
+              "max": "1000000",
+              "start": "0",
+              "step": "1",
+              "unit": "步"
+            }
+          },
+          {
+            "identifier": "day",
+            "name": "日期",
+            "dataType": {
+              "type": "timestamp"
+            }
+          }
+        ]
+      },
+      "isUseShadow": false,
+      "isNoRecord": false
+    },
+    {
+      "identifier": "punch_card_flg",
+      "tag": 1,
+      "name": "打卡记录",
+      "desc": "当天打卡记录，有打卡就记一次，没打卡就不记录",
+      "required": false,
+      "extendConfig": "",
+      "isCanSceneLinkage": 1,
+      "isShareAuthPerm": 0,
+      "funcGroup": 1,
+      "controlMode": 1,
+      "userPerm": 3,
+      "recordMode": 1,
+      "isPassword": 2,
+      "order": 0,
+      "mode": "rw",
+      "define": {
+        "type": "timestamp"
+      },
+      "isUseShadow": false,
+      "isNoRecord": false
+    },
+    {
+      "identifier": "nation",
+      "tag": 1,
+      "name": "民族",
+      "desc": "",
+      "required": false,
+      "extendConfig": "",
+      "isCanSceneLinkage": 1,
+      "isShareAuthPerm": 0,
+      "funcGroup": 1,
+      "controlMode": 1,
+      "userPerm": 0,
+      "recordMode": 0,
+      "isPassword": 2,
+      "order": 0,
+      "mode": "rw",
+      "define": {
+        "type": "string",
+        "max": "2048"
+      },
+      "isUseShadow": false,
+      "isNoRecord": false
+    },
+    {
+      "identifier": "power",
+      "tag": 1,
+      "name": "电量",
+      "desc": "电量强度物模型-时间戳为ms单位",
+      "required": false,
+      "extendConfig": "",
+      "isCanSceneLinkage": 1,
+      "isShareAuthPerm": 0,
+      "funcGroup": 1,
+      "controlMode": 1,
+      "userPerm": 0,
+      "recordMode": 0,
+      "isPassword": 2,
+      "order": 0,
+      "mode": "rw",
+      "define": {
+        "type": "struct",
+        "specs": [
+          {
+            "identifier": "value",
+            "name": "电量",
+            "dataType": {
+              "type": "int",
+              "min": "0",
+              "max": "1000",
+              "start": "0",
+              "step": "1"
+            }
+          },
+          {
+            "identifier": "timestamp",
+            "name": "时间戳",
+            "dataType": {
+              "type": "timestamp"
+            }
+          }
+        ]
+      },
+      "isUseShadow": false,
+      "isNoRecord": false
+    }
+  ],
+  "profile": {
+    "productID": "watch"
+  }
+}

@@ -1,0 +1,14 @@
+[
+  "2025-11-24T13:36:51.013Z {\"otp\":\"times_set_ack\",\"state\":\"succeed\"}",
+  "2025-11-24T13:36:51.093Z {\"otp\":\"times_set_ack\",\"state\":\"succeed\"}",
+  "2025-11-24T13:36:51.574Z {\"otp\":\"cont_ack\",\"keys\":\"succeed\",\"versions\":\"v0.0.3\",\"state\":\"succeed\"}",
+  "2025-11-24T13:36:51.616Z {\"otp\":\"power\",\"data\":[290]}",
+  "2025-11-24T13:36:51.642Z {\"otp\":\"step_num\",\"timestamp\":1447992301,\"data\":[2]}",
+  "2025-11-24T13:36:51.651Z {\"otp\":\"sleep_time\",\"timestamp\":0,\"data\":[0]}",
+  "2025-11-24T13:36:51.755Z {\"otp\":\"send_end\"}",
+  "2025-11-24T13:36:51.765Z {\"otp\":\"cont_ack\",\"keys\":\"succeed\",\"versions\":\"v0.0.3\",\"state\":\"succeed\"}",
+  "2025-11-24T13:36:51.779Z {\"otp\":\"power\",\"data\":[290]}",
+  "2025-11-24T13:36:51.809Z {\"otp\":\"step_num\",\"timestamp\":1447992301,\"data\":[2]}",
+  "2025-11-24T13:36:51.813Z {\"otp\":\"sleep_time\",\"timestamp\":0,\"data\":[0]}",
+  "2025-11-24T13:36:51.836Z {\"otp\":\"send_end\"}"
+]
